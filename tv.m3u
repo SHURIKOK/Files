@@ -1,4 +1,4 @@
-#EXTM3U m3uautoload=1 url-tvg="https://iptvx.one/EPG_LITE"
+#EXTM3U m3uautoload=1 url-tvg="http://gabbarit.drm-play.com/epg_lite.xml.gz"
 #EXTINF:-1 group-title="Россия",Первый канал
 http://72.76.0.150/channel/2cc0125f/index.m3u8?q=1765986513467
 #EXTINF:-1 group-title="Россия",Россия 1 HD
